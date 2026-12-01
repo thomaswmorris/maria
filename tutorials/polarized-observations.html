@@ -210,6 +210,7 @@
 <li class="toctree-l4"><a class="reference internal" href="../usage/instruments/arrays/custom.html">Custom offsets and baselines</a></li>
 </ul>
 </li>
+<li class="toctree-l3"><a class="reference internal" href="../usage/instruments/loading.html">Loading instruments</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../usage/instruments/example-instruments.html">Example instruments</a></li>
 </ul>
 </li>
@@ -384,8 +385,8 @@ Instrument(1 array)
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-2026-10-22 15:47:32.756 INFO: Fetching https://github.com/thomaswmorris/maria-data/raw/master/maps/einstein.h5
-Downloading: 100%|██████████| 932k/932k [00:00&lt;00:00, 133MB/s]
+2026-12-01 05:54:20.620 INFO: Fetching https://github.com/thomaswmorris/maria-data/raw/master/maps/einstein.h5
+Downloading: 100%|██████████| 932k/932k [00:00&lt;00:00, 29.4MB/s]
 </pre></div></div>
 </div>
 <div class="nboutput docutils container">
@@ -456,7 +457,7 @@ ProjectionMap:
 PlanList(1 plans, 1800 s):
                            start_time duration sample_rate target(ra,dec)   center(az,el)
 chunk
-0      2026-10-23 07:19:29.298 +00:00   1800 s       25 Hz   (360°, -23°)  (166°, 46.11°)
+0      2026-12-01 05:54:22.986 +00:00   1800 s       25 Hz   (360°, -23°)  (189°, 46.82°)
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -487,13 +488,13 @@ chunk
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-2026-10-22 15:47:42.123 INFO: Initializing observation 1/1
-2026-10-22 15:47:42.962 INFO: Fetching https://github.com/thomaswmorris/maria-data/raw/master/atmosphere/weather/era5/v2/mauna_kea.h5
-Downloading: 100%|██████████| 15.6M/15.6M [00:00&lt;00:00, 261MB/s]
-2026-10-22 15:47:43.380 INFO: Fetching https://github.com/thomaswmorris/maria-data/raw/master/atmosphere/spectra/am/v4/mauna_kea.h5
-Downloading: 100%|██████████| 62.0M/62.0M [00:00&lt;00:00, 274MB/s]
-Constructing atmosphere: 100%|██████████| 8/8 [00:45&lt;00:00,  5.67s/it]
-2026-10-22 15:48:31.231 INFO: Initialized observation 1/1 in 49.1 s
+2026-12-01 05:54:27.270 INFO: Initializing observation 1/1
+2026-12-01 05:54:27.999 INFO: Fetching https://github.com/thomaswmorris/maria-data/raw/master/atmosphere/weather/era5/v2/mauna_kea.h5
+Downloading: 100%|██████████| 15.6M/15.6M [00:00&lt;00:00, 282MB/s]
+2026-12-01 05:54:28.603 INFO: Fetching https://github.com/thomaswmorris/maria-data/raw/master/atmosphere/spectra/am/v4/mauna_kea.h5
+Downloading: 100%|██████████| 62.0M/62.0M [00:00&lt;00:00, 350MB/s]
+Constructing atmosphere: 100%|██████████| 8/8 [00:43&lt;00:00,  5.42s/it]
+2026-12-01 05:55:13.601 INFO: Initialized observation 1/1 in 46.32 s
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -522,15 +523,15 @@ Simulation
 ├ PlanList(1 plans, 1800 s):
 │                            start_time duration sample_rate target(ra,dec)   center(az,el)
 │ chunk
-│ 0      2026-10-23 07:19:29.298 +00:00   1800 s       25 Hz   (360°, -23°)  (166°, 46.11°)
+│ 0      2026-12-01 05:54:22.986 +00:00   1800 s       25 Hz   (360°, -23°)  (189°, 46.82°)
 ├ Atmosphere(8 processes with 8 layers):
 │ ├ spectrum:
 │ │   region: mauna_kea
 │ └ weather:
 │     region: mauna_kea
 │     altitude: 4092 m
-│     time: Oct 22 21:34:29 -10:00
-│     pwv[mean, rms]: (2.551 mm, 76.54 um)
+│     time: Nov 30 20:09:22 -10:00
+│     pwv[mean, rms]: (2.02 mm, 60.59 um)
 
 </pre></div></div>
 </div>
@@ -550,13 +551,13 @@ Simulation
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-2026-10-22 15:48:31.592 INFO: Simulating observation 1 of 1
-Generating turbulence: 100%|██████████| 8/8 [00:02&lt;00:00,  3.43it/s]
-Sampling turbulence: 100%|██████████| 8/8 [00:04&lt;00:00,  1.98it/s]
-Computing atmospheric emission: 100%|██████████| 1/1 [00:00&lt;00:00,  3.07it/s, band=f150]
-Sampling source &#39;map&#39;: 100%|██████████| 1/1 [00:04&lt;00:00,  4.86s/it, band=f150, message=Sampling channel (105 GHz, 195 GHz)]
-Generating noise: 100%|██████████| 1/1 [00:00&lt;00:00,  1.27it/s, band=f150]
-2026-10-22 15:48:46.065 INFO: Simulated observation 1 of 1 in 14.47 s
+2026-12-01 05:55:13.856 INFO: Simulating observation 1 of 1
+Generating turbulence: 100%|██████████| 8/8 [00:01&lt;00:00,  4.11it/s]
+Sampling turbulence: 100%|██████████| 8/8 [00:03&lt;00:00,  2.36it/s]
+Computing atmospheric emission: 100%|██████████| 1/1 [00:00&lt;00:00,  4.10it/s, band=f150]
+Sampling source &#39;map&#39;: 100%|██████████| 1/1 [00:03&lt;00:00,  3.71s/it, band=f150, message=Sampling channel (105 GHz, 195 GHz)]
+Generating noise: 100%|██████████| 1/1 [00:00&lt;00:00,  1.15it/s, band=f150]
+2026-12-01 05:55:25.548 INFO: Simulated observation 1 of 1 in 11.69 s
 </pre></div></div>
 </div>
 <div class="nboutput docutils container">
@@ -564,7 +565,7 @@ Generating noise: 100%|██████████| 1/1 [00:00&lt;00:00,  1.2
 </div>
 <div class="output_area docutils container">
 <div class="highlight"><pre>
-[TOD(shape=(88, 45000), fields=[&#39;atmosphere&#39;, &#39;map&#39;, &#39;noise&#39;], units=&#39;uK_RJ&#39;, start=2026-10-23 07:49:29.256 +00:00, duration=1800.0s, sample_rate=25.0Hz, metadata={&#39;atmosphere&#39;: True, &#39;sim_time&#39;: &lt;Arrow [2026-10-22T15:48:44.204082+00:00]&gt;, &#39;altitude&#39;: 4092.0, &#39;region&#39;: &#39;mauna_kea&#39;, &#39;pwv&#39;: 2.551, &#39;effective_temperature&#39;: 239.654})]
+[TOD(shape=(88, 45000), fields=[&#39;atmosphere&#39;, &#39;map&#39;, &#39;noise&#39;], units=&#39;uK_RJ&#39;, start=2026-12-01 06:24:22.944 +00:00, duration=1800.0s, sample_rate=25.0Hz, metadata={&#39;atmosphere&#39;: True, &#39;sim_time&#39;: &lt;Arrow [2026-12-01T05:55:24.199165+00:00]&gt;, &#39;altitude&#39;: 4092.0, &#39;region&#39;: &#39;mauna_kea&#39;, &#39;pwv&#39;: 2.02, &#39;effective_temperature&#39;: 238.755})]
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -599,12 +600,12 @@ Generating noise: 100%|██████████| 1/1 [00:00&lt;00:00,  1.2
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-2026-10-22 15:48:50.299 INFO: Inferring center {&#39;ra&#39;: &#39;23ʰ59ᵐ59.39ˢ&#39;, &#39;dec&#39;: &#39;-22°59’58.11”&#39;} for mapper
-2026-10-22 15:48:50.307 INFO: Inferring mapper width 1.197° for mapper from observation patch
-2026-10-22 15:48:50.308 INFO: Inferring mapper height 1.197° to match supplied width
-2026-10-22 15:48:53.275 INFO: Inferring stokes parameters &#39;IQU&#39; for mapper from detector sensitivities
-Preprocessing TODs: 100%|██████████| 1/1 [00:02&lt;00:00,  2.85s/it]
-Computing pointing matrices: 100%|██████████| 1/1 [00:02&lt;00:00,  2.38s/it]
+2026-12-01 05:55:28.279 INFO: Inferring center {&#39;ra&#39;: &#39;23ʰ59ᵐ59.49ˢ&#39;, &#39;dec&#39;: &#39;-22°59’56.59”&#39;} for mapper
+2026-12-01 05:55:28.285 INFO: Inferring mapper width 1.205° for mapper from observation patch
+2026-12-01 05:55:28.285 INFO: Inferring mapper height 1.205° to match supplied width
+2026-12-01 05:55:30.390 INFO: Inferring stokes parameters &#39;IQU&#39; for mapper from detector sensitivities
+Preprocessing TODs: 100%|██████████| 1/1 [00:02&lt;00:00,  2.14s/it]
+Computing pointing matrices: 100%|██████████| 1/1 [00:01&lt;00:00,  1.51s/it]
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -633,9 +634,9 @@ Computing pointing matrices: 100%|██████████| 1/1 [00:02&lt;
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-Updating noise model: 100%|██████████| 1/1 [00:03&lt;00:00,  3.15s/it, tod=1/1]
-Fitting map (epoch 1/2):  43%|████▎     | 217/500 [07:04&lt;10:02,  2.13s/it, alpha=0.00837]2026-10-22 15:56:14.750 INFO: Reached stopping condition for conjugate gradient descent, terminating
-Fitting map (epoch 1/2):  43%|████▎     | 217/500 [07:06&lt;09:16,  1.97s/it, alpha=0.00837]
+Updating noise model: 100%|██████████| 1/1 [00:01&lt;00:00,  1.97s/it, tod=1/1]
+Fitting map (epoch 1/2):  32%|███▏      | 161/500 [02:15&lt;05:15,  1.07it/s, alpha=0.0394]2026-12-01 05:57:56.921 INFO: Reached stopping condition for conjugate gradient descent, terminating
+Fitting map (epoch 1/2):  32%|███▏      | 161/500 [02:16&lt;04:47,  1.18it/s, alpha=0.0394]
 </pre></div></div>
 </div>
 <div class="nboutput docutils container">
@@ -650,9 +651,9 @@ Fitting map (epoch 1/2):  43%|████▎     | 217/500 [07:06&lt;09:16,  1.
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-Updating noise model: 100%|██████████| 1/1 [00:03&lt;00:00,  3.43s/it, tod=1/1]
-Fitting map (epoch 2/2):  38%|███▊      | 190/500 [05:39&lt;09:44,  1.88s/it, alpha=0.00801]2026-10-22 16:02:01.185 INFO: Reached stopping condition for conjugate gradient descent, terminating
-Fitting map (epoch 2/2):  38%|███▊      | 190/500 [05:41&lt;09:16,  1.80s/it, alpha=0.00801]
+Updating noise model: 100%|██████████| 1/1 [00:01&lt;00:00,  1.95s/it, tod=1/1]
+Fitting map (epoch 2/2):  38%|███▊      | 190/500 [02:26&lt;04:48,  1.07it/s, alpha=0.00155]2026-12-01 06:00:27.304 INFO: Reached stopping condition for conjugate gradient descent, terminating
+Fitting map (epoch 2/2):  38%|███▊      | 190/500 [02:27&lt;04:00,  1.29it/s, alpha=0.00155]
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">

@@ -3,7 +3,7 @@
   <head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
-<link rel="index" title="Index" href="../../../genindex.html"><link rel="search" title="Search" href="../../../search.html"><link rel="next" title="Example instruments" href="../example-instruments.html"><link rel="prev" title="Generation" href="generation.html">
+<link rel="index" title="Index" href="../../../genindex.html"><link rel="search" title="Search" href="../../../search.html"><link rel="next" title="Loading instruments" href="../loading.html"><link rel="prev" title="Generation" href="generation.html">
 
     <!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
         <title>Custom offsets and baselines - maria</title>
@@ -209,6 +209,7 @@
 <li class="toctree-l4 current current-page"><a class="current reference internal" href="#">Custom offsets and baselines</a></li>
 </ul>
 </li>
+<li class="toctree-l3"><a class="reference internal" href="../loading.html">Loading instruments</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../example-instruments.html">Example instruments</a></li>
 </ul>
 </li>
@@ -299,27 +300,32 @@
 
 <span class="n">array</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"bands"</span><span class="p">:</span> <span class="p">[</span><span class="n">my_first_band</span><span class="p">,</span> <span class="n">my_other_band</span><span class="p">],</span>
          <span class="s2">"primary_size"</span><span class="p">:</span> <span class="mi">5</span><span class="p">,</span>
-         <span class="s2">"sky_x"</span><span class="p">:</span> <span class="n">sky_x</span><span class="p">,</span>
-         <span class="s2">"sky_y"</span><span class="p">:</span> <span class="n">sky_y</span><span class="p">,</span>
-         <span class="s2">"pol_angle"</span><span class="p">:</span> <span class="p">[</span><span class="mf">22.5</span><span class="p">,</span> <span class="mf">112.5</span><span class="p">,</span> <span class="o">...</span><span class="p">,</span> <span class="mf">87.5</span><span class="p">,</span> <span class="mf">157.5</span><span class="p">],</span>
+         <span class="s2">"xi"</span><span class="p">:</span> <span class="n">xi</span><span class="p">,</span>
+         <span class="s2">"eta"</span><span class="p">:</span> <span class="n">eta</span><span class="p">,</span>
+         <span class="s2">"gamma"</span><span class="p">:</span> <span class="p">[</span><span class="mf">22.5</span><span class="p">,</span> <span class="mf">112.5</span><span class="p">,</span> <span class="o">...</span><span class="p">,</span> <span class="mf">87.5</span><span class="p">,</span> <span class="mf">157.5</span><span class="p">],</span>
          <span class="s2">"band_name"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"my_first_band_name"</span><span class="p">,</span> <span class="s2">"my_first_band_name"</span><span class="p">,</span> <span class="o">...</span><span class="p">,</span> <span class="s2">"my_other_band_name"</span><span class="p">,</span> <span class="s2">"my_other_band_name"</span><span class="p">],</span>
          <span class="s2">"degrees"</span><span class="p">:</span> <span class="kc">True</span><span class="p">}</span>
 </pre></div>
 </div>
-<p>where <code class="docutils literal notranslate"><span class="pre">sky_x</span></code> and <code class="docutils literal notranslate"><span class="pre">sky_y</span></code> are each a one-dimensional array of focal plane offsets in the x and y directions, and where
-each value in the <code class="docutils literal notranslate"><span class="pre">band_name</span></code> parameter matches the name of one of the bands in the supplied <code class="docutils literal notranslate"><span class="pre">bands</span></code> parameter.</p>
+<p>where <code class="docutils literal notranslate"><span class="pre">xi</span></code> and <code class="docutils literal notranslate"><span class="pre">eta</span></code> are each a one-dimensional array of focal plane offsets in the azimuth and elevation directions,
+<code class="docutils literal notranslate"><span class="pre">gamma</span></code> are the polarization angles, and where each value in the <code class="docutils literal notranslate"><span class="pre">band_name</span></code> parameter matches the name of one of the
+bands in the supplied <code class="docutils literal notranslate"><span class="pre">bands</span></code> parameter.</p>
 <p>Similarly, custom baselines can be supplied as e.g.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">array</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"bands"</span><span class="p">:</span> <span class="p">[</span><span class="n">f090</span><span class="p">,</span> <span class="n">f150</span><span class="p">],</span>
          <span class="s2">"primary_size"</span><span class="p">:</span> <span class="mi">5</span><span class="p">,</span>
          <span class="s2">"baseline_x"</span><span class="p">:</span> <span class="n">baseline_x</span><span class="p">,</span>
          <span class="s2">"baseline_y"</span><span class="p">:</span> <span class="n">baseline_y</span><span class="p">,</span>
          <span class="s2">"baseline_z"</span><span class="p">:</span> <span class="n">baseline_z</span><span class="p">,</span>
-         <span class="s2">"pol_angle"</span><span class="p">:</span> <span class="p">[</span><span class="mf">22.5</span><span class="p">,</span> <span class="mf">112.5</span><span class="p">,</span> <span class="o">...</span><span class="p">,</span> <span class="mf">87.5</span><span class="p">,</span> <span class="mf">157.5</span><span class="p">],</span>
+         <span class="s2">"gamma"</span><span class="p">:</span> <span class="p">[</span><span class="mf">22.5</span><span class="p">,</span> <span class="mf">112.5</span><span class="p">,</span> <span class="o">...</span><span class="p">,</span> <span class="mf">87.5</span><span class="p">,</span> <span class="mf">157.5</span><span class="p">],</span>
          <span class="s2">"band_name"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"f090"</span><span class="p">,</span> <span class="s2">"f090"</span><span class="p">,</span> <span class="o">...</span><span class="p">,</span> <span class="s2">"f150"</span><span class="p">,</span> <span class="s2">"f150"</span><span class="p">],</span>
          <span class="s2">"degrees"</span><span class="p">:</span> <span class="kc">True</span><span class="p">}</span>
 </pre></div>
 </div>
 <p>where <code class="docutils literal notranslate"><span class="pre">baseline_x</span></code>, <code class="docutils literal notranslate"><span class="pre">baseline_y</span></code>, and <code class="docutils literal notranslate"><span class="pre">baseline_z</span></code> define the baseline offsets in the eastern, northern, and vertical directions.</p>
+<p>Each detector can also have its own sensitivity, by supplying a per-detector <code class="docutils literal notranslate"><span class="pre">NEP</span></code> (in W√s), <code class="docutils literal notranslate"><span class="pre">NET_RJ</span></code> (in K_RJ√s),
+<code class="docutils literal notranslate"><span class="pre">NET_CMB</span></code> (in K_CMB√s), or <code class="docutils literal notranslate"><span class="pre">NEFD</span></code> (in Jy√s, for a point source). These are converted to an NEP for each detector
+using its band (see <a class="reference internal" href="../noise.html#noise"><span class="std std-ref">Noise</span></a>).</p>
+<p>All of these parameters can also be loaded from a table of detectors (see <a class="reference internal" href="../loading.html#loading-instruments"><span class="std std-ref">Loading instruments</span></a>).</p>
 </section>
 
         </article>
@@ -327,12 +333,12 @@ each value in the <code class="docutils literal notranslate"><span class="pre">b
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="../example-instruments.html">
+          <a class="next-page" href="../loading.html">
               <div class="page-info">
                 <div class="context">
                   <span>Next</span>
                 </div>
-                <div class="title">Example instruments</div>
+                <div class="title">Loading instruments</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
