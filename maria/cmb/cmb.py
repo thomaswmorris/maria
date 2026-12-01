@@ -1,0 +1,49 @@
+from __future__ import annotations
+
+import os
+
+import healpy as hp
+import numpy as np
+
+from ..constants import z_CMB
+from ..io import fetch, get_local_cache_dir
+from ..map import HEALPixMap
+
+CMB_SPECTRUM_SOURCE_URL = (
+    "https://github.com/thomaswmorris/maria-data/raw/master/cmb/spectra/"
+    "COM_PowerSpect_CMB-base-plikHM-TTTEEE-lowl-lowE-lensing-minimum-theory_R3.01.txt"
+)
+CMB_SPECTRUM_CACHE_PATH = "/tmp/maria-data/cmb/spectrum.txt"
+CMB_SPECTRUM_CACHE_MAX_AGE = 30 * 86400  # one month
+
+CMB_MAP_SOURCE_URL = "https://pla.esac.esa.int/pla-sl/data-action?MAP.MAP_OID=15001"
+CMB_MAP_CACHE_PATH = "cmb/planck.fits"
+CMB_MAP_CACHE_MAX_AGE = 30 * 86400  # one month
+
+
+CMB_SOURCES = {
+    "planck": {"spectrum": "cmb/spectra/planck.csv"},
+    "camb": {"spectrum": "/Users/tom/maria/data/cmb/spectra/camb.csv"},
+}
+
+
+def get_cmb(**kwargs):
+    cmb_path = fetch(source_url=CMB_MAP_SOURCE_URL, cache_path=f"{get_local_cache_dir()}/maps/planck_cmb.fits")
+
+    field_dtypes = {
+        "T": np.float32,
+        "Q": np.float32,
+        "U": np.float32,
+        "T_mask": bool,
+        "P_mask": bool,
+    }
+
+    maps = {
+        field: hp.fitsfunc.read_map(cmb_path, field=i).astype(dtype) for i, (field, dtype) in enumerate(field_dtypes.items())
+    }
+
+    maps["T"] = np.where(maps["T_mask"], maps["T"], np.nan)
+    maps["Q"] = np.where(maps["P_mask"], maps["Q"], np.nan)
+    maps["U"] = np.where(maps["P_mask"], maps["U"], np.nan)
+
+    return HEALPixMap(data=np.stack([maps["T"], maps["Q"], maps["U"]], axis=0)[:, None, None], stokes="IQU", z=z_CMB)
