@@ -315,8 +315,8 @@
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-2026-12-21 22:13:37.724 INFO: Fetching https://github.com/thomaswmorris/maria-data/raw/master/maps/cluster2.fits
-Downloading: 100%|██████████| 4.20M/4.20M [00:00&lt;00:00, 60.1MB/s]
+2026-12-21 22:17:29.899 INFO: Fetching https://github.com/thomaswmorris/maria-data/raw/master/maps/cluster2.fits
+Downloading: 100%|██████████| 4.20M/4.20M [00:00&lt;00:00, 124MB/s]
 </pre></div></div>
 </div>
 <div class="nboutput docutils container">
@@ -468,9 +468,9 @@ chunk
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-2026-12-21 22:13:46.292 INFO: Initializing observation 1/1
-Constructing atmosphere: 100%|██████████| 1/1 [00:01&lt;00:00,  1.30s/it]
-2026-12-21 22:13:50.623 INFO: Initialized observation 1/1 in 4.322 s
+2026-12-21 22:17:37.735 INFO: Initializing observation 1/1
+Constructing atmosphere: 100%|██████████| 1/1 [00:01&lt;00:00,  1.50s/it]
+2026-12-21 22:17:41.967 INFO: Initialized observation 1/1 in 4.225 s
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -525,13 +525,13 @@ Simulation
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-2026-12-21 22:13:51.031 INFO: Simulating observation 1 of 1
-Generating turbulence: 100%|██████████| 1/1 [00:00&lt;00:00,  9.37it/s]
-Sampling turbulence: 100%|██████████| 1/1 [00:01&lt;00:00,  1.25s/it]
-Computing atmospheric emission: 100%|██████████| 1/1 [00:00&lt;00:00,  3.32it/s, band=f150]
-Sampling source &#39;map&#39;: 100%|██████████| 1/1 [00:09&lt;00:00,  9.43s/it, band=f150, message=Sampling channel (105 GHz, 195 GHz)]
-Generating noise: 100%|██████████| 1/1 [00:01&lt;00:00,  1.36s/it, band=f150]
-2026-12-21 22:14:10.097 INFO: Simulated observation 1 of 1 in 19.06 s
+2026-12-21 22:17:42.300 INFO: Simulating observation 1 of 1
+Generating turbulence: 100%|██████████| 1/1 [00:00&lt;00:00, 10.18it/s]
+Sampling turbulence: 100%|██████████| 1/1 [00:01&lt;00:00,  1.22s/it]
+Computing atmospheric emission: 100%|██████████| 1/1 [00:00&lt;00:00,  4.46it/s, band=f150]
+Sampling source &#39;map&#39;: 100%|██████████| 1/1 [00:08&lt;00:00,  8.48s/it, band=f150, message=Sampling channel (105 GHz, 195 GHz)]
+Generating noise: 100%|██████████| 1/1 [00:00&lt;00:00,  1.06it/s, band=f150]
+2026-12-21 22:17:59.181 INFO: Simulated observation 1 of 1 in 16.87 s
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -563,12 +563,12 @@ Generating noise: 100%|██████████| 1/1 [00:01&lt;00:00,  1.3
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-2026-12-21 22:14:15.048 INFO: Inferring resolution = 10.5” from detector FWHM
-2026-12-21 22:14:16.325 INFO: Inferring center {&#39;ra&#39;: &#39;17ʰ20ᵐ0.25ˢ&#39;, &#39;dec&#39;: &#39;-9°59’59.38”&#39;} for mapper
-2026-12-21 22:14:16.331 INFO: Inferring mapper height 1.25° to match supplied width
-2026-12-21 22:14:27.281 INFO: Inferring stokes parameters &#39;I&#39; for mapper from detector sensitivities
-Preprocessing TODs: 100%|██████████| 1/1 [00:10&lt;00:00, 10.69s/it]
-Computing pointing matrices: 100%|██████████| 1/1 [00:02&lt;00:00,  2.92s/it]
+2026-12-21 22:18:03.163 INFO: Inferring resolution = 10.5” from detector FWHM
+2026-12-21 22:18:04.242 INFO: Inferring center {&#39;ra&#39;: &#39;17ʰ20ᵐ0.25ˢ&#39;, &#39;dec&#39;: &#39;-9°59’59.38”&#39;} for mapper
+2026-12-21 22:18:04.247 INFO: Inferring mapper height 1.25° to match supplied width
+2026-12-21 22:18:14.623 INFO: Inferring stokes parameters &#39;I&#39; for mapper from detector sensitivities
+Preprocessing TODs: 100%|██████████| 1/1 [00:10&lt;00:00, 10.09s/it]
+Computing pointing matrices: 100%|██████████| 1/1 [00:02&lt;00:00,  2.62s/it]
 </pre></div></div>
 </div>
 <p>The initial solution is just a binning of the data, which has some noise artifacts and is missing some power (especially at large scales):</p>
@@ -593,8 +593,8 @@ Computing pointing matrices: 100%|██████████| 1/1 [00:02&lt;
 <div class="highlight"><pre>
 ProjectionMap:
   data(1, 428, 428):
-    min: -1.763e-04
-    max: 1.641e-04
+    min: -1.840e-04
+    max: 1.531e-04
     units: compton_y
     quantity: compton_y
   nu(1):
@@ -641,8 +641,8 @@ ProjectionMap:
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-Updating noise model: 100%|██████████| 1/1 [00:02&lt;00:00,  2.38s/it, tod=1/1]
-Fitting map (epoch 1/2): 100%|██████████| 50/50 [00:39&lt;00:00,  1.27it/s, alpha=1.79]
+Updating noise model: 100%|██████████| 1/1 [00:02&lt;00:00,  2.78s/it, tod=1/1]
+Fitting map (epoch 1/2): 100%|██████████| 50/50 [00:42&lt;00:00,  1.19it/s, alpha=1.86]
 </pre></div></div>
 </div>
 <div class="nboutput docutils container">
@@ -657,8 +657,8 @@ Fitting map (epoch 1/2): 100%|██████████| 50/50 [00:39&lt;00
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-Updating noise model: 100%|██████████| 1/1 [00:02&lt;00:00,  2.40s/it, tod=1/1]
-Fitting map (epoch 2/2): 100%|██████████| 50/50 [00:40&lt;00:00,  1.25it/s, alpha=1.54]
+Updating noise model: 100%|██████████| 1/1 [00:02&lt;00:00,  2.86s/it, tod=1/1]
+Fitting map (epoch 2/2): 100%|██████████| 50/50 [00:42&lt;00:00,  1.18it/s, alpha=1.61]
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">

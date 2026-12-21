@@ -316,8 +316,8 @@
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-2026-12-21 22:16:21.050 INFO: Fetching https://github.com/thomaswmorris/maria-data/raw/master/maps/M1.h5
-Downloading: 100%|██████████| 21.8M/21.8M [00:00&lt;00:00, 176MB/s]
+2026-12-21 22:20:13.065 INFO: Fetching https://github.com/thomaswmorris/maria-data/raw/master/maps/M1.h5
+Downloading: 100%|██████████| 21.8M/21.8M [00:00&lt;00:00, 260MB/s]
 </pre></div></div>
 </div>
 <div class="nboutput docutils container">
@@ -378,7 +378,7 @@ ProjectionMap:
 PlanList(1 plans, 600 s):
                            start_time duration sample_rate    target(ra,dec)     center(az,el)
 chunk
-0      2026-12-22 02:55:48.705 +00:00    600 s       50 Hz  (83.63°, 22.02°)  (116.3°, 60.98°)
+0      2026-12-22 02:55:55.289 +00:00    600 s       50 Hz  (83.63°, 22.02°)  (116.3°, 60.99°)
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -442,13 +442,13 @@ Instrument(1 array)
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-2026-12-21 22:16:32.604 INFO: Initializing observation 1/1
-2026-12-21 22:16:33.496 INFO: Fetching https://github.com/thomaswmorris/maria-data/raw/master/atmosphere/weather/era5/v2/green_bank.h5
-Downloading: 100%|██████████| 15.6M/15.6M [00:00&lt;00:00, 143MB/s]
-2026-12-21 22:16:34.021 INFO: Fetching https://github.com/thomaswmorris/maria-data/raw/master/atmosphere/spectra/am/v4/green_bank.h5
-Downloading: 100%|██████████| 60.9M/60.9M [00:00&lt;00:00, 204MB/s]
-Constructing atmosphere: 100%|██████████| 8/8 [00:00&lt;00:00, 12.05it/s]
-2026-12-21 22:16:37.200 INFO: Initialized observation 1/1 in 4.586 s
+2026-12-21 22:20:23.562 INFO: Initializing observation 1/1
+2026-12-21 22:20:24.561 INFO: Fetching https://github.com/thomaswmorris/maria-data/raw/master/atmosphere/weather/era5/v2/green_bank.h5
+Downloading: 100%|██████████| 15.6M/15.6M [00:00&lt;00:00, 210MB/s]
+2026-12-21 22:20:25.614 INFO: Fetching https://github.com/thomaswmorris/maria-data/raw/master/atmosphere/spectra/am/v4/green_bank.h5
+Downloading: 100%|██████████| 60.9M/60.9M [00:00&lt;00:00, 267MB/s]
+Constructing atmosphere: 100%|██████████| 8/8 [00:00&lt;00:00, 13.99it/s]
+2026-12-21 22:20:28.287 INFO: Initialized observation 1/1 in 4.718 s
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -477,14 +477,14 @@ Simulation
 ├ PlanList(1 plans, 600 s):
 │                            start_time duration sample_rate    target(ra,dec)     center(az,el)
 │ chunk
-│ 0      2026-12-22 02:55:48.705 +00:00    600 s       50 Hz  (83.63°, 22.02°)  (116.3°, 60.98°)
+│ 0      2026-12-22 02:55:55.289 +00:00    600 s       50 Hz  (83.63°, 22.02°)  (116.3°, 60.99°)
 ├ Atmosphere(8 processes with 8 layers):
 │ ├ spectrum:
 │ │   region: green_bank
 │ └ weather:
 │     region: green_bank
 │     altitude: 825 m
-│     time: Dec 21 22:00:48 -05:00
+│     time: Dec 21 22:00:55 -05:00
 │     pwv[mean, rms]: (8.844 mm, 265.3 um)
 
 </pre></div></div>
@@ -503,13 +503,13 @@ Simulation
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-2026-12-21 22:16:37.586 INFO: Simulating observation 1 of 1
-Generating turbulence: 100%|██████████| 8/8 [00:00&lt;00:00, 38.58it/s]
-Sampling turbulence: 100%|██████████| 8/8 [00:02&lt;00:00,  2.67it/s]
-Computing atmospheric emission: 100%|██████████| 1/1 [00:00&lt;00:00,  5.23it/s, band=m2/f093]
-Sampling source &#39;map&#39;: 100%|██████████| 1/1 [00:06&lt;00:00,  6.31s/it, band=m2/f093, message=Sampling channel (74 GHz, 105 GHz)]
-Generating noise: 100%|██████████| 1/1 [00:00&lt;00:00,  1.02it/s, band=m2/f093]
-2026-12-21 22:16:51.628 INFO: Simulated observation 1 of 1 in 14.04 s
+2026-12-21 22:20:28.607 INFO: Simulating observation 1 of 1
+Generating turbulence: 100%|██████████| 8/8 [00:00&lt;00:00, 41.98it/s]
+Sampling turbulence: 100%|██████████| 8/8 [00:02&lt;00:00,  2.91it/s]
+Computing atmospheric emission: 100%|██████████| 1/1 [00:00&lt;00:00,  6.19it/s, band=m2/f093]
+Sampling source &#39;map&#39;: 100%|██████████| 1/1 [00:05&lt;00:00,  5.78s/it, band=m2/f093, message=Sampling channel (74 GHz, 105 GHz)]
+Generating noise: 100%|██████████| 1/1 [00:00&lt;00:00,  1.23it/s, band=m2/f093]
+2026-12-21 22:20:41.070 INFO: Simulated observation 1 of 1 in 12.46 s
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -540,12 +540,12 @@ Generating noise: 100%|██████████| 1/1 [00:00&lt;00:00,  1.0
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-2026-12-21 22:16:56.627 INFO: Inferring center {&#39;ra&#39;: &#39;05ʰ34ᵐ32.21ˢ&#39;, &#39;dec&#39;: &#39;22°00’56.33”&#39;} for mapper
-2026-12-21 22:16:56.635 INFO: Inferring mapper width 23.4’ for mapper from observation patch
-2026-12-21 22:16:56.636 INFO: Inferring mapper height 23.4’ to match supplied width
-2026-12-21 22:17:01.734 INFO: Inferring stokes parameters &#39;I&#39; for mapper from detector sensitivities
-Preprocessing TODs: 100%|██████████| 1/1 [00:04&lt;00:00,  4.51s/it]
-Computing pointing matrices: 100%|██████████| 1/1 [00:01&lt;00:00,  1.79s/it]
+2026-12-21 22:20:45.373 INFO: Inferring center {&#39;ra&#39;: &#39;05ʰ34ᵐ32.21ˢ&#39;, &#39;dec&#39;: &#39;22°00’56.32”&#39;} for mapper
+2026-12-21 22:20:45.380 INFO: Inferring mapper width 23.58’ for mapper from observation patch
+2026-12-21 22:20:45.381 INFO: Inferring mapper height 23.58’ to match supplied width
+2026-12-21 22:20:49.388 INFO: Inferring stokes parameters &#39;I&#39; for mapper from detector sensitivities
+Preprocessing TODs: 100%|██████████| 1/1 [00:03&lt;00:00,  3.86s/it]
+Computing pointing matrices: 100%|██████████| 1/1 [00:01&lt;00:00,  1.44s/it]
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -568,8 +568,8 @@ Computing pointing matrices: 100%|██████████| 1/1 [00:01&lt;
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-Updating noise model: 100%|██████████| 1/1 [00:01&lt;00:00,  1.25s/it, tod=1/1]
-Fitting map (epoch 1/1): 100%|██████████| 100/100 [00:53&lt;00:00,  1.88it/s, alpha=0.0907]
+Updating noise model: 100%|██████████| 1/1 [00:01&lt;00:00,  1.18s/it, tod=1/1]
+Fitting map (epoch 1/1): 100%|██████████| 100/100 [00:52&lt;00:00,  1.90it/s, alpha=0.0915]
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">

@@ -416,14 +416,14 @@ Instrument(1 array)
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-2026-12-21 22:10:45.368 INFO: Initializing observation 1/2
-2026-12-21 22:10:45.814 INFO: Initialized observation 1/2 in 439.2 ms
-2026-12-21 22:10:45.814 INFO: Initializing observation 2/2
-2026-12-21 22:10:45.889 INFO: Initialized observation 2/2 in 67.72 ms
-Generating CMB (nside=1024):   0%|          | 0/1 [00:00&lt;?, ?it/s]2026-12-21 22:10:46.980 INFO: Fetching https://github.com/thomaswmorris/maria-data/raw/master/cmb/spectra/lensed.csv
+2026-12-21 22:14:32.753 INFO: Initializing observation 1/2
+2026-12-21 22:14:33.190 INFO: Initialized observation 1/2 in 431 ms
+2026-12-21 22:14:33.191 INFO: Initializing observation 2/2
+2026-12-21 22:14:33.258 INFO: Initialized observation 2/2 in 61.52 ms
+Generating CMB (nside=1024):   0%|          | 0/1 [00:00&lt;?, ?it/s]2026-12-21 22:14:33.887 INFO: Fetching https://github.com/thomaswmorris/maria-data/raw/master/cmb/spectra/lensed.csv
 
-Downloading: |          | 3.72M/? [00:00&lt;00:00, 59.7MB/s]
-Generating CMB (nside=1024): 100%|██████████| 1/1 [00:10&lt;00:00, 10.32s/it]
+Downloading: |          | 3.72M/? [00:00&lt;00:00, 125MB/s]
+Generating CMB (nside=1024): 100%|██████████| 1/1 [00:08&lt;00:00,  8.18s/it]
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -488,14 +488,14 @@ Simulation
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-2026-12-21 22:10:56.908 INFO: Simulating observation 1 of 2
-Sampling source &#39;cmb&#39;: 100%|██████████| 2/2 [00:08&lt;00:00,  4.11s/it, band=act/pa5/f150, message=Sampling channel (105 GHz, 195 GHz)]
-Generating noise: 100%|██████████| 2/2 [00:00&lt;00:00,  2.03it/s, band=act/pa5/f150]
-2026-12-21 22:11:06.378 INFO: Simulated observation 1 of 2 in 9.463 s
-2026-12-21 22:11:06.379 INFO: Simulating observation 2 of 2
-Sampling source &#39;cmb&#39;: 100%|██████████| 2/2 [00:07&lt;00:00,  3.69s/it, band=act/pa5/f150, message=Sampling channel (105 GHz, 195 GHz)]
-Generating noise: 100%|██████████| 2/2 [00:00&lt;00:00,  5.59it/s, band=act/pa5/f150]
-2026-12-21 22:11:14.346 INFO: Simulated observation 2 of 2 in 7.961 s
+2026-12-21 22:14:41.954 INFO: Simulating observation 1 of 2
+Sampling source &#39;cmb&#39;: 100%|██████████| 2/2 [00:15&lt;00:00,  7.53s/it, band=act/pa5/f150, message=Sampling channel (105 GHz, 195 GHz)]
+Generating noise: 100%|██████████| 2/2 [00:00&lt;00:00,  2.23it/s, band=act/pa5/f150]
+2026-12-21 22:14:58.130 INFO: Simulated observation 1 of 2 in 16.17 s
+2026-12-21 22:14:58.131 INFO: Simulating observation 2 of 2
+Sampling source &#39;cmb&#39;: 100%|██████████| 2/2 [00:14&lt;00:00,  7.25s/it, band=act/pa5/f150, message=Sampling channel (105 GHz, 195 GHz)]
+Generating noise: 100%|██████████| 2/2 [00:00&lt;00:00,  7.36it/s, band=act/pa5/f150]
+2026-12-21 22:15:13.086 INFO: Simulated observation 2 of 2 in 14.95 s
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -533,12 +533,12 @@ Generating noise: 100%|██████████| 2/2 [00:00&lt;00:00,  5.5
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-2026-12-21 22:11:18.947 INFO: Inferring center {&#39;ra&#39;: &#39;01ʰ37ᵐ19.10ˢ&#39;, &#39;dec&#39;: &#39;-16°09’0.45”&#39;} for mapper
-2026-12-21 22:11:18.956 INFO: Inferring mapper width 3.61° for mapper from observation patch
-2026-12-21 22:11:18.957 INFO: Inferring mapper height 3.61° to match supplied width
-2026-12-21 22:11:19.283 INFO: Inferring stokes parameters &#39;IQU&#39; for mapper from detector sensitivities
-Preprocessing TODs: 100%|██████████| 2/2 [00:00&lt;00:00,  4.55it/s]
-Mapping: 100%|██████████| 2/2 [00:01&lt;00:00,  1.44it/s, tod=1/2]
+2026-12-21 22:15:17.275 INFO: Inferring center {&#39;ra&#39;: &#39;01ʰ37ᵐ19.10ˢ&#39;, &#39;dec&#39;: &#39;-16°09’0.45”&#39;} for mapper
+2026-12-21 22:15:17.282 INFO: Inferring mapper width 3.61° for mapper from observation patch
+2026-12-21 22:15:17.283 INFO: Inferring mapper height 3.61° to match supplied width
+2026-12-21 22:15:17.555 INFO: Inferring stokes parameters &#39;IQU&#39; for mapper from detector sensitivities
+Preprocessing TODs: 100%|██████████| 2/2 [00:00&lt;00:00,  6.45it/s]
+Mapping: 100%|██████████| 2/2 [00:00&lt;00:00,  2.21it/s, tod=1/2]
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
@@ -570,12 +570,12 @@ Mapping: 100%|██████████| 2/2 [00:01&lt;00:00,  1.44it/s, to
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-2026-12-21 22:11:23.739 INFO: Inferring center {&#39;ra&#39;: &#39;01ʰ37ᵐ19.10ˢ&#39;, &#39;dec&#39;: &#39;-16°09’0.45”&#39;} for mapper
-2026-12-21 22:11:23.747 INFO: Inferring mapper width 3.592° for mapper from observation patch
-2026-12-21 22:11:23.748 INFO: Inferring mapper height 3.592° to match supplied width
-2026-12-21 22:11:24.062 INFO: Inferring stokes parameters &#39;IQU&#39; for mapper from detector sensitivities
-Preprocessing TODs: 100%|██████████| 2/2 [00:00&lt;00:00,  5.02it/s]
-Computing pointing matrices: 100%|██████████| 2/2 [00:03&lt;00:00,  1.92s/it]
+2026-12-21 22:15:21.267 INFO: Inferring center {&#39;ra&#39;: &#39;01ʰ37ᵐ19.10ˢ&#39;, &#39;dec&#39;: &#39;-16°09’0.45”&#39;} for mapper
+2026-12-21 22:15:21.274 INFO: Inferring mapper width 3.592° for mapper from observation patch
+2026-12-21 22:15:21.274 INFO: Inferring mapper height 3.592° to match supplied width
+2026-12-21 22:15:21.523 INFO: Inferring stokes parameters &#39;IQU&#39; for mapper from detector sensitivities
+Preprocessing TODs: 100%|██████████| 2/2 [00:00&lt;00:00,  6.37it/s]
+Computing pointing matrices: 100%|██████████| 2/2 [00:03&lt;00:00,  1.51s/it]
 </pre></div></div>
 </div>
 <div class="nbinput docutils container">
@@ -594,7 +594,7 @@ Computing pointing matrices: 100%|██████████| 2/2 [00:03&lt;
 <div class="highlight"><pre>
 ProjectionMap:
   data(3, 2, 215, 215):
-    min: -1.507e+03
+    min: -1.508e+03
     max: 1.693e+03
     units: uK_CMB
     quantity: cmb_temperature_anisotropy
@@ -639,8 +639,8 @@ ProjectionMap:
 </div>
 <div class="output_area stderr docutils container">
 <div class="highlight"><pre>
-Updating noise model: 100%|██████████| 2/2 [00:03&lt;00:00,  1.83s/it, tod=2/2]
-Fitting map (epoch 1/1): 100%|██████████| 50/50 [00:55&lt;00:00,  1.12s/it, alpha=1.82e+8]
+Updating noise model: 100%|██████████| 2/2 [00:03&lt;00:00,  1.85s/it, tod=2/2]
+Fitting map (epoch 1/1): 100%|██████████| 50/50 [00:58&lt;00:00,  1.18s/it, alpha=1.82e+8]
 </pre></div></div>
 </div>
 <div class="nboutput nblast docutils container">
